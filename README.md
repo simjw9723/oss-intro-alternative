@@ -41,3 +41,7 @@ bash run_all.sh
 ## 적용 라이선스
 
 Apache License 2.0 ([LICENSE](LICENSE))
+
+## Docker 이미지 이름
+
+simjw9723/oss_alt:final
