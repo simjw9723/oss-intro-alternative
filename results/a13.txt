@@ -1,8 +1,8 @@
 합계 56
--rwxr-x--- 1 ubuntu ubuntu 145 11월 15 23:19 a01.sh
--rwxr-x--- 1 ubuntu ubuntu  94 11월 15 23:19 a02.sh
--rwxr-x--- 1 ubuntu ubuntu 117 11월 15 23:19 a03.sh
--rwxr-x--- 1 ubuntu ubuntu  76 11월 15 23:19 a04.sh
+-rwxr-x--- 1 ubuntu ubuntu 199 12월 13 00:05 a01.sh
+-rwxr-x--- 1 ubuntu ubuntu 113 12월 13 00:05 a02.sh
+-rwxr-x--- 1 ubuntu ubuntu 134 12월 13 00:05 a03.sh
+-rwxr-x--- 1 ubuntu ubuntu  93 12월 12 23:48 a04.sh
 -rwxr-x--- 1 ubuntu ubuntu 218 11월 15 23:19 a05.sh
 -rwxr-x--- 1 ubuntu ubuntu 277 11월 15 23:19 a06.sh
 -rwxr-x--- 1 ubuntu ubuntu 130 11월 15 23:19 a07.sh
